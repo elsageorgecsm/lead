@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Alex Morgan",
+    "company": "SwiftLine Logistics",
+    "use_case": "Looking to automate inbound calls from carriers to check shipment and delivery status."
+  },
+  {
+    "name": "Priya Nair",
+    "company": "BlueRoute Freight Services",
+    "use_case": "Needs an AI assistant to handle driver check-in calls and reduce manual dispatch workload."
+  },
+  {
+    "name": "Carlos Fernandez",
+    "company": "NorthStar 3PL",
+    "use_case": "Exploring voice automation for order tracking and warehouse coordination."
+  },
+  {
+    "name": "Emily Chen",
+    "company": "UrbanMove Transportation",
+    "use_case": "Wants to qualify inbound logistics partner inquiries and route urgent calls faster."
+  },
+  {
+    "name": "Rahul Verma",
+    "company": "TransCargo Supply Chain Solutions",
+    "use_case": "Interested in using AI voice agents to manage high-volume shipment status inquiries."
+  }
+]
